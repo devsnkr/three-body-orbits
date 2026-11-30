@@ -1,0 +1,34 @@
+PASS  маркеры: mp_eight_80.txt
+PASS  маркеры: mp_eight_negctl.txt
+PASS  маркеры: double_eight.txt
+PASS  маркеры: mp_mothI_128.txt
+PASS  маркеры: mp_mothI_160.txt
+PASS  маркеры: mp_mothI_128_krein.txt
+PASS  маркеры: mp_mothI_160_krein.txt
+PASS  маркеры: mp_butterflyI_200_r30.txt
+PASS  маркеры: mp_butterflyI_200_r34.txt
+PASS  маркеры: mp_butterflyI_240_r30.txt
+PASS  моль I: оболочки «a» попарно пересекаются (4 прогонов)
+PASS  моль I: оболочки «b» попарно пересекаются (4 прогонов)
+PASS  моль I: оболочки «tau» попарно пересекаются (4 прогонов)
+PASS  моль I: оболочки «rho1» попарно пересекаются (4 прогонов)
+PASS  моль I: оболочки «rho2» попарно пересекаются (4 прогонов)
+PASS  бабочка I: оболочки «a» попарно пересекаются (3 прогонов)
+PASS  бабочка I: оболочки «b» попарно пересекаются (3 прогонов)
+PASS  бабочка I: оболочки «tau» попарно пересекаются (3 прогонов)
+PASS  бабочка I: оболочки «rho1» попарно пересекаются (3 прогонов)
+PASS  бабочка I: оболочки «rho2» попарно пересекаются (3 прогонов)
+PASS  восьмёрка: rho1 (MPFR) ⊂ rho1 (double)
+PASS  восьмёрка: rho2 (MPFR) ⊂ rho2 (double)
+PASS  маркеры: arb_eight.txt
+PASS  arb_eight.txt: оболочки a, b, tau, rho1, rho2 пересекаются с CAPD (mp_eight_80.txt), сравнено 5
+PASS  маркеры: arb_mothI.txt
+PASS  arb_mothI.txt: оболочки a, b, tau, rho1, rho2 пересекаются с CAPD (mp_mothI_128.txt), сравнено 5
+PASS  маркеры: arb_butterflyI.txt
+PASS  arb_butterflyI.txt: оболочки a, b, tau, rho1, rho2 пересекаются с CAPD (mp_butterflyI_200_r34.txt), сравнено 5
+PASS  восьмёрка: данные Hristov et al. (100 знаков) внутри доказанного бокса (a, b, T/2)
+PASS  моль I: данные Hristov et al. (100 знаков) внутри доказанного бокса (a, b, T/2)
+PASS  восьмёрка: данные Hristov et al. внутри бокса Arb (радиус 7e-51)
+PASS  моль I: данные Hristov et al. внутри бокса Arb (радиус 7e-73)
+PASS  числа отчёта совпадают с логами (make_values.py)
+ИТОГО проверок: 33, PASS 33, FAIL 0
